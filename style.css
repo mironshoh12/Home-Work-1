@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "IBM Plex Sans", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 28px;
+  color: #3f3f3f;
+  background: #ffffff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #57b18a;
+}
+
+img {
+  display: block;
+}
+
+h1,
+h2 {
+  font-family: "IBM Plex Serif", Georgia, serif;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 64px;
+  line-height: 76px;
+  margin-bottom: 36px;
+}
+
+h2 {
+  font-size: 46px;
+  line-height: 56px;
+  margin-bottom: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1168px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  height: 72px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 21px;
+  font-weight: 600;
+  color: #57b18a;
+}
+
+.header-phone {
+  margin-left: auto;
+  margin-right: 24px;
+  color: #707070;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  height: 48px;
+  padding: 0 24px;
+  border: 1px solid #ececf4;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #57b18a;
+}
+
+.button:hover {
+  border-color: #57b18a;
+}
+
+.menu {
+  border-top: 1px solid #ececf4;
+  border-bottom: 1px solid #dcdce8;
+}
+
+.menu-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  color: #707070;
+}
+
+.menu a {
+  padding: 9px 0;
+  border-bottom: 3px solid transparent;
+  white-space: nowrap;
+}
+
+.menu .active {
+  border-color: #57b18a;
+}
+
+.arrow::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-left: 8px;
+  margin-bottom: 3px;
+  border-right: 2px solid #707070;
+  border-bottom: 2px solid #707070;
+  transform: rotate(45deg);
+}
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 45px;
+}
+
+.about-text {
+  width: 48%;
+  padding-top: 20px;
+  padding-bottom: 40px;
+}
+
+.about p {
+  margin-bottom: 28px;
+}
+
+.about img {
+  width: 48%;
+  align-self: flex-end;
+}
+
+.cards-block {
+  padding: 100px 0;
+  background: #f9f8fe;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 552px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.card p {
+  max-width: 1000px;
+  padding: 40px 36px 12px;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 32px;
+  text-align: center;
+}
+
+.card img {
+  width: 90%;
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+.pink {
+  background: #ffe3d8;
+}
+
+.mint {
+  background: #ddefe8;
+}
+
+.yellow {
+  background: #fff2cb;
+}
+
+.purple {
+  background: #e6e6fc;
+}
+
+.salary {
+  justify-content: flex-end;
+}
+
+.salary p {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 58%;
+  text-align: left;
+}
+
+.contacts {
+  padding: 54px 0;
+  background: #ddefe8;
+}
+
+.contacts-content {
+  display: flex;
+  align-items: center;
+}
+
+.contacts-text {
+  width: 60%;
+}
+
+.contacts p {
+  max-width: 420px;
+  font-size: 20px;
+}
+
+.contacts a {
+  white-space: nowrap;
+}
+
+.contacts img {
+  width: 168px;
+}
+
+.footer {
+  padding-top: 56px;
+  padding-bottom: 64px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 1.4fr;
+  gap: 24px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #ececf4;
+}
+
+.footer-contacts,
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.footer-contacts {
+  gap: 12px;
+}
+
+.footer-contacts .logo {
+  margin-bottom: 12px;
+}
+
+.footer-contacts .button {
+  margin-top: 8px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding-top: 20px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #707070;
+}
+
+.footer-bottom p:first-child {
+  max-width: 620px;
+}
+
+.footer-bottom p:last-child {
+  max-width: 130px;
+  text-align: right;
+}
